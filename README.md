@@ -1,93 +1,71 @@
-# ⚛️ Quantum Gate Simulation & Visualization
+# Quantum Gate Simulation and Visualization
 
-This project demonstrates the mathematical behavior of quantum gates using Python and NumPy.  
-It simulates how **single-qubit and two-qubit gates** transform qubit states and visualizes these transformations through amplitude plots, measurement probabilities, and Bloch sphere analysis.
+A Python-based project that explores the mathematical foundations of quantum computing through quantum gate simulation.
 
----
+The project uses NumPy to represent and apply quantum gates to qubit states, while Matplotlib is used to visualize state transformations through amplitude plots, measurement probabilities, and Bloch vector representations.
 
-## 🧠 What This Project Demonstrates
+## Key Features
 
-✔ Implementation of common quantum gates using matrix representation  
-✔ Simulation of qubit evolution starting from initial state \|0⟩  
-✔ Measurement probability comparison across gates  
-✔ Real vs imaginary amplitude visualization  
-✔ Bloch vector calculation to represent quantum state on the Bloch sphere  
-✔ Includes both **single-qubit** and **two-qubit** gates
+- Matrix-based implementation of commonly used quantum gates
+- Simulation of single-qubit and two-qubit state transformations
+- Qubit state evolution from the initial state |0⟩
+- Calculation and comparison of measurement probabilities
+- Visualization of real and imaginary probability amplitudes
+- Bloch vector calculations for representing quantum states
 
----
-
-## 📦 Dependencies
+## Dependencies
 
 Install the required libraries:
 
 ```bash
 pip install numpy matplotlib
-````
-
-Optional for Bloch visualization:
-
-```bash
-pip install mpl_toolkits
 ```
 
----
+## Implemented Quantum Gates
 
-## 🧮 Included Gates
+### Single-Qubit Gates
 
-### **Single-Qubit Gates**
+| Gate | Description |
+|---|---|
+| Pauli-X | Bit flip (quantum NOT gate) |
+| Pauli-Y | Rotation around the Y-axis |
+| Pauli-Z | Phase flip |
+| Hadamard (H) | Creates superposition |
+| Phase S | π/2 phase shift |
+| Phase T (π/8 Gate) | π/4 phase shift |
+| RX(θ), RY(θ), RZ(ϕ) | Rotation gates |
 
-| Gate                | Purpose                     |
-| ------------------- | --------------------------- |
-| Pauli-X             | Bit flip (quantum NOT gate) |
-| Pauli-Y             | Rotates around Y-axis       |
-| Pauli-Z             | Phase flip                  |
-| Hadamard (H)        | Creates superposition       |
-| Phase S             | π/2 phase shift             |
-| Phase T (π/8 Gate)  | π/4 phase shift             |
-| RX(θ), RY(θ), RZ(ϕ) | Rotation gates              |
+### Two-Qubit Gates
 
-### **Two-Qubit Gates**
+| Gate | Description |
+|---|---|
+| CNOT | Controlled NOT operation |
+| CZ | Controlled phase flip |
+| SWAP | Exchanges qubit states |
 
-| Gate | Purpose               |
-| ---- | --------------------- |
-| CNOT | Controlled NOT        |
-| CZ   | Controlled phase flip |
-| SWAP | Exchange qubit states |
+## Simulation Workflow
 
----
+The simulation follows these steps:
 
-## ▶️ Running the Simulation
-
-The code performs the following steps:
-
-1. Defines quantum gates as matrices
-2. Applies each gate to the initial qubit state:
+1. Defines quantum gates using matrix representations.
+2. Initializes the qubit in the computational basis state:
 
 ```python
 |0⟩ = [[1],
        [0]]
 ```
 
-3. Computes:
+3. Applies quantum gates to transform the initial state.
+4. Calculates the resulting state, measurement probabilities, amplitude components, and Bloch vectors.
+5. Visualizes the results using Matplotlib.
 
-   * Final qubit state
-   * Measurement probabilities
-   * Real/imaginary amplitudes
-   * Bloch vectors
+## Future Improvements
 
-4. Plots results using `matplotlib`.
+- Interactive 3D Bloch sphere visualization
+- Extended multi-qubit simulation using tensor products
+- Quantum circuit-based execution
+- Simulation of measurement-induced state collapse
 
----
+## Project Objective
 
-## 🚀 Future Enhancements
-
-🔹 3D Bloch sphere full visualization
-🔹 Add multi-qubit state simulation (Tensor products)
-🔹 Support for circuit-based execution
-🔹 Add measurement collapse simulation
-
----
-
-## 🧑‍💻 Purpose
-
-This project serves as a **learning tool for quantum computing fundamentals**, showcasing how gates manipulate quantum states beyond classical logic.
+The project provides a practical introduction to quantum computing concepts by demonstrating how quantum gates manipulate qubit states and how these transformations can be represented mathematically and visually.
